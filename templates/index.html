@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Digital Gate Pass</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #1f242d;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #ededed;
+    }
+
+    .container {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 50px 60px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px #0ef;
+      display: flex;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .left-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .main-title {
+      font-size: 2.3rem;
+      font-weight: 700;
+      color: #0ef;
+      text-shadow: 0 0 10px #0ef;
+    }
+
+    .subtitle {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #ededed;
+      text-shadow: 0 0 5px #0ef;
+      margin-top: -10px;
+    }
+
+    .panel-links {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .panel-links a {
+      padding: 12px 50px;
+      background: #0ef;
+      color: #333;
+      font-size: 1.1rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #0ef;
+      transition: background 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .panel-links a:hover {
+      background: #08e8de;
+      box-shadow: 0 0 15px #08e8de;
+    }
+
+    .image-section img {
+      width: 250px;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 0 15px #0ef;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="left-section">
+      <h1 class="main-title">MAHATMA GANDHI INSTITUTION OF TECHNOLOGY</h1>
+      <h2 class="subtitle">DIGITAL GATE PASS</h2>
+      <div class="panel-links">
+        <a href="/hod">Go to HOD Panel</a>
+        <a href="/security">Go to Security Panel</a>
+      </div>
+    </div>
+
+    <div class="image-section">
+      <img src="{{ url_for('static', filename='ig.png') }}" alt="Image">
+    </div>
+  </div>
+</body>
+</html>
